@@ -1,6 +1,6 @@
 {
   "name": "@lemuayala/glass-ui-mcp",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "mcpName": "io.github.lemuayala/glass-ui",
   "description": "Model Context Protocol (MCP) server for Glass UI — generate iOS-style glassmorphism components and GLASS.md specs for Web (Tailwind) and React Native (expo-blur / NativeWind).",
   "license": "MIT",
@@ -49,10 +49,11 @@
   },
   "dependencies": {
     "@lemuayala/glass-ui-core": "workspace:*",
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/server": "^2.4.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
     "@types/node": "^22",
     "typescript": "^6.0.3"
   }

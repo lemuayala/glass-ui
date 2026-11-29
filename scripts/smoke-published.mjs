@@ -35,11 +35,11 @@ const corePkg = JSON.parse(await readFile(new URL("../packages/core/package.json
 const version = process.argv[2] ?? mcpPkg.version
 const VISIBILITY_TIMEOUT_MS = Number(process.env.SMOKE_NPM_WAIT_MS ?? 180_000)
 
-// The MCP SDK is a dependency of the MCP package — resolve it from there.
+// The MCP client SDK is a devDependency of the MCP package — resolve it from there.
 const requireFromMcp = createRequire(mcpPkgJsonUrl)
 const sdkImport = (path) => import(pathToFileURL(requireFromMcp.resolve(path)).href)
-const { Client } = await sdkImport("@modelcontextprotocol/sdk/client/index.js")
-const { StdioClientTransport } = await sdkImport("@modelcontextprotocol/sdk/client/stdio.js")
+const { Client } = await sdkImport("@modelcontextprotocol/client")
+const { StdioClientTransport } = await sdkImport("@modelcontextprotocol/client/stdio")
 
 const failures = []
 const check = (ok, label) => {
