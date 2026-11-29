@@ -7,6 +7,15 @@ release workflow publishes the section as the GitHub Release notes.
 
 ## [Unreleased]
 
+## [0.7.1] - 2026-11-30
+
+### Changed
+
+- MCP: moved to the split MCP SDK v2 (`@modelcontextprotocol/server`). The 1.x SDK shipped HTTP servers (express,
+  hono, cors and friends) that a stdio server never uses; installing `@lemuayala/glass-ui-mcp` now pulls 3 packages
+  instead of 95. Same tools, resources and prompt, nothing to change in your MCP client config.
+- Site: lucide-react 1.x, TypeScript 6.0.3, sonner 2 and minor dependency updates.
+
 ## [0.7.0] - 2026-11-26
 
 ### Security
@@ -129,7 +138,8 @@ release workflow publishes the section as the GitHub Release notes.
 - Landing at `/`, playground at `/play`, shareable URLs.
 - `GlassSwitch` and `GlassNavigationBar` (7 primitives), EN / ES.
 
-[Unreleased]: https://github.com/lemuayala/glass-ui/compare/v0.7.0...HEAD
+[Unreleased]: https://github.com/lemuayala/glass-ui/compare/v0.7.1...HEAD
+[0.7.1]: https://github.com/lemuayala/glass-ui/compare/v0.7.0...v0.7.1
 [0.7.0]: https://github.com/lemuayala/glass-ui/releases/tag/v0.7.0
 [0.6.1]: https://github.com/lemuayala/glass-ui/releases/tag/v0.6.1
 [0.6.0]: https://github.com/lemuayala/glass-ui/releases/tag/v0.6.0
