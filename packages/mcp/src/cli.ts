@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
+import { StdioServerTransport } from "@modelcontextprotocol/server/stdio"
 import { createGlassMcpServer, printMcpClientConfig } from "./server.js"
 
 const args = process.argv.slice(2)

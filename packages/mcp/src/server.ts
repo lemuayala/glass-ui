@@ -20,7 +20,7 @@ import {
   type GlassOptions,
   type ProjectProfile,
 } from "@lemuayala/glass-ui-core"
-import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js"
+import { McpServer } from "@modelcontextprotocol/server"
 import { z } from "zod"
 
 const componentEnum = z.enum([
