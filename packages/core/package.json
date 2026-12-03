@@ -54,7 +54,7 @@
     "tailwind-merge": "^3.7.1"
   },
   "devDependencies": {
-    "@types/node": "^22",
+    "@types/node": "^26",
     "typescript": "^6.0.3"
   }
 }
