@@ -12,7 +12,7 @@
 
   <br/>
 
-  [![Live Demo](https://img.shields.io/badge/Live%20Demo-glass--ui--play.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://glass-ui-play.vercel.app)
+  [![Landing](https://img.shields.io/badge/Live%20Demo-glass--ui--play.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://glass-ui-play.vercel.app)
   [![Playground](https://img.shields.io/badge/Open-Playground-111827?style=for-the-badge)](https://glass-ui-play.vercel.app/play)
   [![npm core](https://img.shields.io/npm/v/@lemuayala/glass-ui-core?style=for-the-badge&logo=npm&label=glass-ui-core&color=cb3837)](https://www.npmjs.com/package/@lemuayala/glass-ui-core)
   [![npm mcp](https://img.shields.io/npm/v/@lemuayala/glass-ui-mcp?style=for-the-badge&logo=npm&label=glass-ui-mcp&color=cb3837)](https://www.npmjs.com/package/@lemuayala/glass-ui-mcp)
